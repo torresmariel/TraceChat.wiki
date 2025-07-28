@@ -16,7 +16,6 @@
       <p>3. Na categoria <strong>Chats</strong>, com o destaque sobre o chat relevante, clicar em Opções (ou clicar com o botão direito do mouse na tabela) >>> Marcação Avançada >>> <strong><span style="color: forestgreen;">Marcar itens destacados e subitens (<em>Ctrl+R</em>)</span></strong>.</p>
       <p>4. Na categoria <strong>Mensagens Instantâneas</strong>, clicar em Opções (ou clicar com o botão direito do mouse na tabela) >>> <strong><span style="color: forestgreen;">Exportar Propriedades dos Itens Marcados</span></strong> >>> Salvar o arquivo com o nome de sua preferência em uma pasta onde o encontre futuramente.</p>
       <p><mark>Repetir os passos 1, 3 e 4 para cada Chat relevante da extração.</mark></p>
-
       <p><strong>Nessa página:</strong></p>
       <p>5. Na Janela de Processamento, escolha o <strong>fuso horário</strong> que deseja.</p>
       <p>6. Na Janela de Processamento, escolha no <strong>Item 1</strong> o arquivo exportado do IPED que contém as propriedades dos áudios. Esse arquivo foi gerado no Item 2 das Orientações.</p>

@@ -1,25 +1,51 @@
-<p>
-    O TraceChat promove a conversão dos dados do arquivo <em>.csv</em> exportado do IPED contendo as propriedades das Mensagens Instantâneas e as transcrições dos áudios referenciados para um arquivo no formato <em>.xlsx</em> que então pode ser formatado e incluído em documentos de texto. Os dados são convertidos automaticamente para o GMT selecionado pelo usuário e previamente exibidos em uma tabela nessa mesma página para avaliação do usuário.
-  </p>
-  <p>
-    <mark>A responsabilidade pela veracidade e conferência dos dados é do usuário. Sempre cheque se os dados estão corretos!</mark>
-  </p>
-</header>
+# Manual de Uso Rápido: TraceChat Multiplataforma
+**Desenvolvimento:** Mariel Stedile Torres
 
-<div class="content-wrapper">
-  <aside>
-    <div>
-      <h3>ORIENTAÇÕES</h3>
-      <p><strong>No IPED:</strong></p>
-      <p>1. Limpar os filtros e desmarcar todos os itens.</p>
-      <p>2. Na categoria <strong>Multimídia>Áudios</strong>, clicar sobre algum item da tabela e <strong><span style="color: blue;">destacar</span></strong> todos os itens pressionando <em>Ctr+A</em>. Clicar em Opções (ou clicar com o botão direito do mouse na tabela) >>> <strong><span style="color: blue;">Exportar Propriedades dos Itens Destacados</span></strong> >>> Salvar o arquivo com o nome de sua preferência em uma pasta onde o encontre futuramente.</p>
-      <p>3. Na categoria <strong>Chats</strong>, com o destaque sobre o chat relevante, clicar em Opções (ou clicar com o botão direito do mouse na tabela) >>> Marcação Avançada >>> <strong><span style="color: forestgreen;">Marcar itens destacados e subitens (<em>Ctrl+R</em>)</span></strong>.</p>
-      <p>4. Na categoria <strong>Mensagens Instantâneas</strong>, clicar em Opções (ou clicar com o botão direito do mouse na tabela) >>> <strong><span style="color: forestgreen;">Exportar Propriedades dos Itens Marcados</span></strong> >>> Salvar o arquivo com o nome de sua preferência em uma pasta onde o encontre futuramente.</p>
-      <p><mark>Repetir os passos 1, 3 e 4 para cada Chat relevante da extração.</mark></p>
-      <p><strong>No TraceChat:</strong></p>
-      <p>5. Na Janela de Processamento, escolha o <strong>fuso horário</strong> que deseja.</p>
-      <p>6. Na Janela de Processamento, escolha no <strong>Item 1</strong> o arquivo exportado do IPED que contém as propriedades dos áudios. Esse arquivo foi gerado no Item 2 das Orientações.</p>
-      <p>7. Na Janela de Processamento, escolha no <strong>Item 2</strong> o arquivo exportado do IPED que contém as propriedades das Mensagens Instantâneas. Esse arquivo foi gerado no Item 4 das Orientações.</p>
-      <p>8. Na Janela de Processamento, clicar no <strong>botão Processar e Exportar</strong>. Será gerada uma tabela nessa mesma página e o download do arquivo <em>.xlsx</em> poderá ser feito.</p>
-      <p><mark>Repetir os passos 7 e 8 para cada Chat relevante da extração, gerando uma nova tabela e um novo arquivo para download.</mark></p>
-    </div>
+## Guia de Uso para Chats montados no IPED
+
+### Parte 1: Preparação no Computador
+1. No seu computador, crie uma pasta para cada conversa que deseja processar.
+
+### Parte 2: Preparação no IPED (Siga a ordem exata para garantir o funcionamento):
+2. Limpe os filtros e desmarque todos os itens.
+3. Na categoria **Chats**: Selecione o chat de interesse > **Opções** > **Marcação Avançada** > **Marcar itens destacados e subitens** (`Ctrl+R`).
+4. Selecione: **Opções** > **Exportar Propriedades dos Itens Marcados**.
+5. Na janela **Escolher Propriedades** (IPED V4.3.1) selecione para que sejam exibidas **TODAS** as colunas > Marque todos os itens usando a caixa de seleção **Marcar/Desmarcar tudo**.
+6. Salve com o nome de seu interesse, no formato `CSV`, na pasta do caso.
+7. Limpe os itens marcados (caixa de seleção no canto superior direito).
+8. Ainda na categoria **Chats**: Selecione o chat > **Opções** > **Marcação Avançada** > **Marcar itens destacados e referências** (`Ctrl+F`).
+9. Selecione: **Opções** > **Exportar Propriedades dos Itens Marcados**.
+10. Na janela **Escolher Propriedades** (IPED V4.3.1) selecione para que sejam exibidas **TODAS** as colunas > Marque todos os itens usando a caixa de seleção **Marcar/Desmarcar tudo**.
+11. Selecione: **Opções** > **Exportar Itens Marcados** > Salve na pasta do caso.
+
+> [!NOTE]
+> **Nota 1:** Repita para cada chat, salvando em uma nova pasta cada conversa.
+
+> [!NOTE]
+> **Nota 2:** Para o processamento do **SKYECC**, Executar apenas até o passo 10, salvando os arquivos gerado na mesma pasta onde estão os arquivos 'conversation'.
+
+### Parte 3: No TraceChat
+* **Seleção:** Clique em 'Selecionar' e aponte para a pasta criada.
+* **Configuração:** No menu 'Configurações de Saída', escolha o Fuso Horário desejado.
+* **Execução:** Clique no botão verde 'PROCESSAR'.
+* **Nota:** O sistema varrerá a pasta. Se houver conflitos, um alerta vermelho aparecerá.
+* **Filtro:** Na janela que abrir, confira o período encontrado e ajuste a Data Inicial e Final.
+* **Conclusão:** Aguarde a barra de progresso. Ao final, uma janela mostrará os links para o Relatório e o Log.
+
+## Solução de Conflitos
+
+> [!WARNING]
+> **Erro 'Conflito de Fontes':** Existem arquivos de WhatsApp e SkyECC na mesma pasta. Separe-os em pastas distintas.
+
+> [!WARNING]
+> **Erro 'Arquivos Duplicados':** Existem dois CSVs com o mesmo cabeçalho. Mantenha apenas o correto.
+
+## Funcionalidades Principais
+* **Autodetecção Inteligente:** Localiza e classifica arquivos automaticamente.
+* **Modo Estrito:** Bloqueia execução se houver ambiguidade de arquivos.
+* **Fuso Horário Dinâmico:** Converte UTC para o horário local selecionado.
+* **Mídia Visual:** Gera thumbnails para vídeos, PDFs e imagens.
+* **Auditoria Completa:** Gera Log (.txt) com rastreabilidade total.
+* **Saída Organizada:** Cria pasta exclusiva `[RESULTADOS]` para não misturar arquivos.
+
+    <mark>A responsabilidade pela veracidade e conferência dos dados é do usuário. Sempre cheque se os dados estão corretos!</mark>

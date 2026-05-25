@@ -47,5 +47,5 @@
 * **Mídia Visual:** Gera thumbnails para vídeos, PDFs e imagens.
 * **Auditoria Completa:** Gera Log (.txt) com rastreabilidade total.
 * **Saída Organizada:** Cria pasta exclusiva `[RESULTADOS]` para não misturar arquivos.
-
-    <mark>A responsabilidade pela veracidade e conferência dos dados é do usuário. Sempre cheque se os dados estão corretos!</mark>
+> [!WARNING]
+>    <mark>A responsabilidade pela veracidade e conferência dos dados é do usuário. Sempre cheque se os dados estão corretos!</mark>

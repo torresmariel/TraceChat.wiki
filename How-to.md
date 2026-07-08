@@ -16,13 +16,14 @@
 8. Ainda na categoria **Chats**: Selecione o chat > **Opções** > **Marcação Avançada** > **Marcar itens destacados e referências** (`Ctrl+F`).
 9. Selecione: **Opções** > **Exportar Propriedades dos Itens Marcados**.
 10. Na janela **Escolher Propriedades** (IPED V4.3.1) selecione para que sejam exibidas **TODAS** as colunas > Marque todos os itens usando a caixa de seleção **Marcar/Desmarcar tudo**.
-11. Selecione: **Opções** > **Exportar Itens Marcados** > Salve na pasta do caso.
+11. Salve com o nome de seu interesse, no formato `CSV`, na pasta do caso.
+12. Selecione: **Opções** > **Exportar Itens Marcados** > Salve na pasta do caso.
 
 > [!NOTE]
 > **Nota 1:** Repita para cada chat, salvando em uma nova pasta cada conversa.
 
 > [!NOTE]
-> **Nota 2:** Para o processamento do **SKYECC**, Executar apenas até o passo 10, salvando os arquivos gerado na mesma pasta onde estão os arquivos 'conversation'.
+> **Nota 2:** Para o processamento do **SKYECC**, Executar apenas até o passo 11, salvando os arquivos gerado na mesma pasta onde estão os arquivos 'conversation'.
 
 ### Parte 3: No TraceChat
 * **Seleção:** Clique em 'Selecionar' e aponte para a pasta criada.
